@@ -33,7 +33,7 @@ Para verificar memória (com Valgrind instalado):
 - Dados ficam em memória durante a execução; não foi solicitada persistência em disco. Os nomes do gerador são fictícios.
 - Status da equipe é representado pelo ponteiro atual: NULL significa disponível.
 
-## Dúvidas a discutir com o professor
+## Dúvidas sobre a implementação
 Ainda não há registro de perguntas efetivamente feitas ao professor. Confirmar as decisões acima, especialmente a correspondência tipo de chamado/equipe, a política quando falta equipe e o cancelamento durante atendimento. Atualizar esta seção com as respostas reais antes da entrega.
 
 ## Organização e memória
