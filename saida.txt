@@ -1,0 +1,3270 @@
+100000 instalacao(oes) carregada(s) de instalacoes.txt.
+10 equipe(s) carregada(s) de equipes.txt.
+
+===== CENTRAL DE DESPACHO - REDE ELETRICA =====
+Chamados na central: 0 | Instalacoes sem energia: 0
+1 - Instalacoes
+2 - Fase de abertura (atendente)
+3 - Fase de atendimento (coordenador)
+4 - Historico
+0 - Sair
+Opcao: 
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #1 aberto para a UC 100000339 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #2 aberto para a UC 100001414 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #3 aberto para a UC 100000203 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #4 aberto para a UC 100000033 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #5 aberto para a UC 100000146 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #6 aberto para a UC 100000307 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #7 aberto para a UC 100000089 (urgencia 2).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #8 aberto para a UC 100000470 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #9 aberto para a UC 100001259 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #10 aberto para a UC 100000446 (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #11 aberto para a UC 100000268 (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #12 aberto para a UC 100001337 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #13 aberto para a UC 100001531 (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #14 aberto para a UC 100001788 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #15 aberto para a UC 100000943 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #6 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #16 aberto para a UC 100001432 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #17 aberto para a UC 100000573 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #18 aberto para a UC 100000667 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #19 aberto para a UC 100001378 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #20 aberto para a UC 100001641 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #21 aberto para a UC 100000611 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #22 aberto para a UC 100001151 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #23 aberto para a UC 100001497 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #21 (Poste danificado, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #24 aberto para a UC 100000932 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #25 aberto para a UC 100000345 (urgencia 2).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #26 aberto para a UC 100001393 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #11 (Fio caido, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #27 aberto para a UC 100000703 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #28 aberto para a UC 100000168 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #8 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #29 aberto para a UC 100001272 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #30 aberto para a UC 100000755 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #31 aberto para a UC 100000683 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #32 aberto para a UC 100000275 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #33 aberto para a UC 100000838 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #34 aberto para a UC 100001575 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #35 aberto para a UC 100001013 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #16 (Poste danificado, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #36 aberto para a UC 100000047 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #37 aberto para a UC 100000014 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #38 aberto para a UC 100001666 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #39 aberto para a UC 100001312 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #40 aberto para a UC 100001628 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #41 aberto para a UC 100000649 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #42 aberto para a UC 100001589 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #43 aberto para a UC 100000427 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #44 aberto para a UC 100001194 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #45 aberto para a UC 100000795 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #25 (Transformador com defeito, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #46 aberto para a UC 100001732 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #47 aberto para a UC 100000994 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #31 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): A solicitacao ja estava aberta (chamado #24), mas foi atualizada para fio caido (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #48 aberto para a UC 100001148 (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #49 aberto para a UC 100001516 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #50 aberto para a UC 100000418 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #51 aberto para a UC 100001602 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #52 aberto para a UC 100000621 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #53 aberto para a UC 100000774 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #54 aberto para a UC 100000051 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #55 aberto para a UC 100001425 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #56 aberto para a UC 100000738 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #57 aberto para a UC 100001177 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #37 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #58 aberto para a UC 100001633 (urgencia 2).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #31 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #59 aberto para a UC 100001611 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #5 (Poste danificado, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #60 aberto para a UC 100000519 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #61 aberto para a UC 100001047 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #62 aberto para a UC 100001951 (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #63 aberto para a UC 100001203 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #64 aberto para a UC 100000695 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #65 aberto para a UC 100001839 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #66 aberto para a UC 100000608 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #67 aberto para a UC 100001345 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #68 aberto para a UC 100000364 (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #28 (Poste danificado, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): A solicitacao ja estava aberta (chamado #41), mas foi atualizada para fio caido (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #69 aberto para a UC 100000565 (urgencia 2).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #70 aberto para a UC 100000480 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #71 aberto para a UC 100000892 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): A solicitacao ja estava aberta (chamado #57), mas foi atualizada para fio caido (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #72 aberto para a UC 100000631 (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #65 (Transformador com defeito, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #73 aberto para a UC 100001714 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #74 aberto para a UC 100000652 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #75 aberto para a UC 100000869 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #76 aberto para a UC 100001776 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #25 (Transformador com defeito, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #77 aberto para a UC 100000103 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #78 aberto para a UC 100001447 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #79 aberto para a UC 100000808 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #80 aberto para a UC 100001038 (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #81 aberto para a UC 100000810 (urgencia 2).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #82 aberto para a UC 100001238 (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #83 aberto para a UC 100001874 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #84 aberto para a UC 100001389 (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #85 aberto para a UC 100000670 (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #86 aberto para a UC 100000252 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #87 aberto para a UC 100000742 (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #88 aberto para a UC 100001328 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #89 aberto para a UC 100001912 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #11 (Fio caido, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #90 aberto para a UC 100001929 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): A solicitacao ja estava aberta (chamado #21), mas foi atualizada para fio caido (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #91 aberto para a UC 100000851 (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #92 aberto para a UC 100000005 (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #57 (Fio caido, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #93 aberto para a UC 100000130 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #38 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #79 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #94 aberto para a UC 100001000 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #77 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #53 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #95 aberto para a UC 100001212 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #65 (Transformador com defeito, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): A solicitacao ja estava aberta (chamado #43), mas foi atualizada para fio caido (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #96 aberto para a UC 100001764 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #97 aberto para a UC 100000464 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #81 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #82 (Fio caido, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #74 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #98 aberto para a UC 100000359 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #39 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #75 (Transformador com defeito, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #99 aberto para a UC 100001844 (urgencia 2).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #36 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #50 (Poste danificado, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #100 aberto para a UC 100001558 (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #101 aberto para a UC 100000028 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #102 aberto para a UC 100000218 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #103 aberto para a UC 100001860 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #104 aberto para a UC 100001121 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #91 (Fio caido, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): A solicitacao ja estava aberta (chamado #33), mas foi atualizada para fio caido (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #105 aberto para a UC 100001700 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #106 aberto para a UC 100000371 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #98 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #30 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #56 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): A solicitacao ja estava aberta (chamado #28), mas foi atualizada para fio caido (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #107 aberto para a UC 100000317 (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #97 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #26 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #108 aberto para a UC 100000959 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #67 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #109 aberto para a UC 100001266 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #91 (Fio caido, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #110 aberto para a UC 100000821 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #35 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #111 aberto para a UC 100000404 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #53 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #112 aberto para a UC 100000119 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #113 aberto para a UC 100000541 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #114 aberto para a UC 100001829 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #115 aberto para a UC 100001995 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #116 aberto para a UC 100000886 (urgencia 2).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #82 (Fio caido, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #51 (Poste danificado, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #111 (Poste danificado, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #100 (Fio caido, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #117 aberto para a UC 100000763 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #15 (Transformador com defeito, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #118 aberto para a UC 100000243 (urgencia 2).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #33 (Fio caido, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #119 aberto para a UC 100001983 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #35 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #17 (Poste danificado, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #120 aberto para a UC 100000919 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #80 (Fio caido, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #121 aberto para a UC 100001901 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #76 (Transformador com defeito, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #122 aberto para a UC 100001892 (urgencia 2).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #123 aberto para a UC 100001651 (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #22 (Poste danificado, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): A solicitacao ja estava aberta (chamado #34), mas foi atualizada para fio caido (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #124 aberto para a UC 100001793 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #61 (Poste danificado, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #125 aberto para a UC 100001474 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #126 aberto para a UC 100001543 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #42 (Transformador com defeito, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #127 aberto para a UC 100000583 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #128 aberto para a UC 100001809 (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #129 aberto para a UC 100000285 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #124 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #130 aberto para a UC 100000979 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #19 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #37 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #29 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #117 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #131 aberto para a UC 100001723 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #28 (Fio caido, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #85 (Fio caido, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #132 aberto para a UC 100001297 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Sua solicitacao ja foi aberta: chamado #126 (Falta de energia, Aberto).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): Chamado #133 aberto para a UC 100001489 (urgencia 3).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): A solicitacao ja estava aberta (chamado #83), mas foi atualizada para fio caido (urgencia 1).
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: Proximo chamado: #10 | UC 100000446 | Fio caido | urgencia 1 | equipe: - | Aberto
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: 
+[Urgencia 1 - Risco a vida]
+  #10 | UC 100000446 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #11 | UC 100000268 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #13 | UC 100001531 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #24 | UC 100000932 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #48 | UC 100001148 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #62 | UC 100001951 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #68 | UC 100000364 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #41 | UC 100000649 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #57 | UC 100001177 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #72 | UC 100000631 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #80 | UC 100001038 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #82 | UC 100001238 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #84 | UC 100001389 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #85 | UC 100000670 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #87 | UC 100000742 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #21 | UC 100000611 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #91 | UC 100000851 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #92 | UC 100000005 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #43 | UC 100000427 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #100 | UC 100001558 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #33 | UC 100000838 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #28 | UC 100000168 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #107 | UC 100000317 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #123 | UC 100001651 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #34 | UC 100001575 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #128 | UC 100001809 | Fio caido | urgencia 1 | equipe: - | Aberto
+  #83 | UC 100001874 | Fio caido | urgencia 1 | equipe: - | Aberto
+
+[Urgencia 2 - Servico essencial]
+  #7 | UC 100000089 | Falta de energia | urgencia 2 | equipe: - | Aberto
+  #25 | UC 100000345 | Transformador com defeito | urgencia 2 | equipe: - | Aberto
+  #58 | UC 100001633 | Falta de energia | urgencia 2 | equipe: - | Aberto
+  #69 | UC 100000565 | Falta de energia | urgencia 2 | equipe: - | Aberto
+  #81 | UC 100000810 | Falta de energia | urgencia 2 | equipe: - | Aberto
+  #99 | UC 100001844 | Falta de energia | urgencia 2 | equipe: - | Aberto
+  #116 | UC 100000886 | Falta de energia | urgencia 2 | equipe: - | Aberto
+  #118 | UC 100000243 | Falta de energia | urgencia 2 | equipe: - | Aberto
+  #122 | UC 100001892 | Falta de energia | urgencia 2 | equipe: - | Aberto
+
+[Urgencia 3 - Demais casos]
+  #1 | UC 100000339 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #2 | UC 100001414 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #3 | UC 100000203 | Transformador com defeito | urgencia 3 | equipe: - | Aberto
+  #4 | UC 100000033 | Transformador com defeito | urgencia 3 | equipe: - | Aberto
+  #5 | UC 100000146 | Poste danificado | urgencia 3 | equipe: - | Aberto
+  #6 | UC 100000307 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #8 | UC 100000470 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #9 | UC 100001259 | Poste danificado | urgencia 3 | equipe: - | Aberto
+  #12 | UC 100001337 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #14 | UC 100001788 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #15 | UC 100000943 | Transformador com defeito | urgencia 3 | equipe: - | Aberto
+  #16 | UC 100001432 | Poste danificado | urgencia 3 | equipe: - | Aberto
+  #17 | UC 100000573 | Poste danificado | urgencia 3 | equipe: - | Aberto
+  #18 | UC 100000667 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #19 | UC 100001378 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #20 | UC 100001641 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #22 | UC 100001151 | Poste danificado | urgencia 3 | equipe: - | Aberto
+  #23 | UC 100001497 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #26 | UC 100001393 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #27 | UC 100000703 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #29 | UC 100001272 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #30 | UC 100000755 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #31 | UC 100000683 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #32 | UC 100000275 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #35 | UC 100001013 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #36 | UC 100000047 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #37 | UC 100000014 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #38 | UC 100001666 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #39 | UC 100001312 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #40 | UC 100001628 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #42 | UC 100001589 | Transformador com defeito | urgencia 3 | equipe: - | Aberto
+  #44 | UC 100001194 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #45 | UC 100000795 | Poste danificado | urgencia 3 | equipe: - | Aberto
+  #46 | UC 100001732 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #47 | UC 100000994 | Poste danificado | urgencia 3 | equipe: - | Aberto
+  #49 | UC 100001516 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #50 | UC 100000418 | Poste danificado | urgencia 3 | equipe: - | Aberto
+  #51 | UC 100001602 | Poste danificado | urgencia 3 | equipe: - | Aberto
+  #52 | UC 100000621 | Poste danificado | urgencia 3 | equipe: - | Aberto
+  #53 | UC 100000774 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #54 | UC 100000051 | Poste danificado | urgencia 3 | equipe: - | Aberto
+  #55 | UC 100001425 | Transformador com defeito | urgencia 3 | equipe: - | Aberto
+  #56 | UC 100000738 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #59 | UC 100001611 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #60 | UC 100000519 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #61 | UC 100001047 | Poste danificado | urgencia 3 | equipe: - | Aberto
+  #63 | UC 100001203 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #64 | UC 100000695 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #65 | UC 100001839 | Transformador com defeito | urgencia 3 | equipe: - | Aberto
+  #66 | UC 100000608 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #67 | UC 100001345 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #70 | UC 100000480 | Poste danificado | urgencia 3 | equipe: - | Aberto
+  #71 | UC 100000892 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #73 | UC 100001714 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #74 | UC 100000652 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #75 | UC 100000869 | Transformador com defeito | urgencia 3 | equipe: - | Aberto
+  #76 | UC 100001776 | Transformador com defeito | urgencia 3 | equipe: - | Aberto
+  #77 | UC 100000103 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #78 | UC 100001447 | Poste danificado | urgencia 3 | equipe: - | Aberto
+  #79 | UC 100000808 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #86 | UC 100000252 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #88 | UC 100001328 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #89 | UC 100001912 | Transformador com defeito | urgencia 3 | equipe: - | Aberto
+  #90 | UC 100001929 | Poste danificado | urgencia 3 | equipe: - | Aberto
+  #93 | UC 100000130 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #94 | UC 100001000 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #95 | UC 100001212 | Transformador com defeito | urgencia 3 | equipe: - | Aberto
+  #96 | UC 100001764 | Poste danificado | urgencia 3 | equipe: - | Aberto
+  #97 | UC 100000464 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #98 | UC 100000359 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #101 | UC 100000028 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #102 | UC 100000218 | Poste danificado | urgencia 3 | equipe: - | Aberto
+  #103 | UC 100001860 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #104 | UC 100001121 | Poste danificado | urgencia 3 | equipe: - | Aberto
+  #105 | UC 100001700 | Poste danificado | urgencia 3 | equipe: - | Aberto
+  #106 | UC 100000371 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #108 | UC 100000959 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #109 | UC 100001266 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #110 | UC 100000821 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #111 | UC 100000404 | Poste danificado | urgencia 3 | equipe: - | Aberto
+  #112 | UC 100000119 | Poste danificado | urgencia 3 | equipe: - | Aberto
+  #113 | UC 100000541 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #114 | UC 100001829 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #115 | UC 100001995 | Poste danificado | urgencia 3 | equipe: - | Aberto
+  #117 | UC 100000763 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #119 | UC 100001983 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #120 | UC 100000919 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #121 | UC 100001901 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #124 | UC 100001793 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #125 | UC 100001474 | Poste danificado | urgencia 3 | equipe: - | Aberto
+  #126 | UC 100001543 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #127 | UC 100000583 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #129 | UC 100000285 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #130 | UC 100000979 | Transformador com defeito | urgencia 3 | equipe: - | Aberto
+  #131 | UC 100001723 | Falta de energia | urgencia 3 | equipe: - | Aberto
+  #132 | UC 100001297 | Poste danificado | urgencia 3 | equipe: - | Aberto
+  #133 | UC 100001489 | Transformador com defeito | urgencia 3 | equipe: - | Aberto
+
+Total de chamados pendentes: 133
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: A UC 100001591 nao possui chamado aberto.
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Chamado #117 cancelado.
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Chamado #44 cancelado.
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Chamado #32 cancelado.
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Chamado #69 cancelado.
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Chamado #16 cancelado.
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: A UC 100000064 nao possui chamado aberto.
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Chamado #83 cancelado.
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Chamado #90 cancelado.
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: A UC 100001281 nao possui chamado aberto.
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: A UC 100000763 nao possui chamado aberto.
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: A UC 100000190 nao possui chamado aberto.
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Chamado #81 cancelado.
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Chamado #4 cancelado.
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: A UC 100000981 nao possui chamado aberto.
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Chamado #70 cancelado.
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: A UC 100000322 nao possui chamado aberto.
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: A UC 100000927 nao possui chamado aberto.
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Chamado #131 cancelado.
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: UC: Chamado #74 cancelado.
+
+===== FASE DE ABERTURA =====
+1 - Abrir chamado
+2 - Cancelar chamado
+3 - Consultar proximo chamado
+4 - Listar chamados pendentes
+0 - Voltar
+Opcao: 
+===== CENTRAL DE DESPACHO - REDE ELETRICA =====
+Chamados na central: 121 | Instalacoes sem energia: 121
+1 - Instalacoes
+2 - Fase de abertura (atendente)
+3 - Fase de atendimento (coordenador)
+4 - Historico
+0 - Sair
+Opcao: 
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #10 (UC 100000446, Fio caido) despachado para a Equipe 09.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #11 (UC 100000268, Fio caido) despachado para a Equipe 03.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #13 (UC 100001531, Fio caido) despachado para a Equipe 06.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #24 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #7 (UC 100000089, Falta de energia) despachado para a Equipe 01.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #24 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #25 (UC 100000345, Transformador com defeito) despachado para a Equipe 07.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #24 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #58 (UC 100001633, Falta de energia) despachado para a Equipe 08.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #24 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #99 (UC 100001844, Falta de energia) despachado para a Equipe 05.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #24 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #116 (UC 100000886, Falta de energia) despachado para a Equipe 02.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #24 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #118 (UC 100000243, Falta de energia) despachado para a Equipe 10.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #24 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #122 (UC 100001892, Falta de energia) despachado para a Equipe 04.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #24 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #1 (urgencia 3) aguardando equipe de Rede.
+Nenhum chamado pode ser despachado agora: nao ha equipe adequada disponivel.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #24 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #1 (urgencia 3) aguardando equipe de Rede.
+Nenhum chamado pode ser despachado agora: nao ha equipe adequada disponivel.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Equipe 01 | Rede | Em atendimento | chamado #7 (UC 100000089, Falta de energia)
+Equipe 02 | Rede | Em atendimento | chamado #116 (UC 100000886, Falta de energia)
+Equipe 03 | Linha viva | Em atendimento | chamado #11 (UC 100000268, Fio caido)
+Equipe 04 | Rede | Em atendimento | chamado #122 (UC 100001892, Falta de energia)
+Equipe 05 | Rede | Em atendimento | chamado #99 (UC 100001844, Falta de energia)
+Equipe 06 | Linha viva | Em atendimento | chamado #13 (UC 100001531, Fio caido)
+Equipe 07 | Rede | Em atendimento | chamado #25 (UC 100000345, Transformador com defeito)
+Equipe 08 | Rede | Em atendimento | chamado #58 (UC 100001633, Falta de energia)
+Equipe 09 | Linha viva | Em atendimento | chamado #10 (UC 100000446, Fio caido)
+Equipe 10 | Rede | Em atendimento | chamado #118 (UC 100000243, Falta de energia)
+Total: 10 equipe(s) em atendimento.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Linha viva (0 disponivel(is)):
+  (nenhuma)
+Rede (0 disponivel(is)):
+  (nenhuma)
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #7 concluido. Equipe 01 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #116 concluido. Equipe 02 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #11 concluido. Equipe 03 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #122 concluido. Equipe 04 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #99 concluido. Equipe 05 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #13 concluido. Equipe 06 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #25 concluido. Equipe 07 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #58 concluido. Equipe 08 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #10 concluido. Equipe 09 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #118 concluido. Equipe 10 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #24 (UC 100000932, Fio caido) despachado para a Equipe 03.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #48 (UC 100001148, Fio caido) despachado para a Equipe 06.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #62 (UC 100001951, Fio caido) despachado para a Equipe 09.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #68 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #1 (UC 100000339, Falta de energia) despachado para a Equipe 01.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #68 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #2 (UC 100001414, Falta de energia) despachado para a Equipe 02.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #68 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #3 (UC 100000203, Transformador com defeito) despachado para a Equipe 04.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #68 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #5 (UC 100000146, Poste danificado) despachado para a Equipe 05.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #68 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #6 (UC 100000307, Falta de energia) despachado para a Equipe 07.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #68 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #8 (UC 100000470, Falta de energia) despachado para a Equipe 08.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #68 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #9 (UC 100001259, Poste danificado) despachado para a Equipe 10.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #68 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #12 (urgencia 3) aguardando equipe de Rede.
+Nenhum chamado pode ser despachado agora: nao ha equipe adequada disponivel.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #68 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #12 (urgencia 3) aguardando equipe de Rede.
+Nenhum chamado pode ser despachado agora: nao ha equipe adequada disponivel.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Equipe 01 | Rede | Em atendimento | chamado #1 (UC 100000339, Falta de energia)
+Equipe 02 | Rede | Em atendimento | chamado #2 (UC 100001414, Falta de energia)
+Equipe 03 | Linha viva | Em atendimento | chamado #24 (UC 100000932, Fio caido)
+Equipe 04 | Rede | Em atendimento | chamado #3 (UC 100000203, Transformador com defeito)
+Equipe 05 | Rede | Em atendimento | chamado #5 (UC 100000146, Poste danificado)
+Equipe 06 | Linha viva | Em atendimento | chamado #48 (UC 100001148, Fio caido)
+Equipe 07 | Rede | Em atendimento | chamado #6 (UC 100000307, Falta de energia)
+Equipe 08 | Rede | Em atendimento | chamado #8 (UC 100000470, Falta de energia)
+Equipe 09 | Linha viva | Em atendimento | chamado #62 (UC 100001951, Fio caido)
+Equipe 10 | Rede | Em atendimento | chamado #9 (UC 100001259, Poste danificado)
+Total: 10 equipe(s) em atendimento.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Linha viva (0 disponivel(is)):
+  (nenhuma)
+Rede (0 disponivel(is)):
+  (nenhuma)
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #1 concluido. Equipe 01 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #2 concluido. Equipe 02 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #24 concluido. Equipe 03 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #3 concluido. Equipe 04 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #5 concluido. Equipe 05 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #48 concluido. Equipe 06 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #6 concluido. Equipe 07 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #8 concluido. Equipe 08 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #62 concluido. Equipe 09 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #9 concluido. Equipe 10 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #68 (UC 100000364, Fio caido) despachado para a Equipe 03.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #41 (UC 100000649, Fio caido) despachado para a Equipe 06.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #57 (UC 100001177, Fio caido) despachado para a Equipe 09.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #72 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #12 (UC 100001337, Falta de energia) despachado para a Equipe 01.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #72 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #14 (UC 100001788, Falta de energia) despachado para a Equipe 02.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #72 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #15 (UC 100000943, Transformador com defeito) despachado para a Equipe 04.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #72 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #17 (UC 100000573, Poste danificado) despachado para a Equipe 05.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #72 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #18 (UC 100000667, Falta de energia) despachado para a Equipe 07.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #72 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #19 (UC 100001378, Falta de energia) despachado para a Equipe 08.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #72 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #20 (UC 100001641, Falta de energia) despachado para a Equipe 10.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #72 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #22 (urgencia 3) aguardando equipe de Rede.
+Nenhum chamado pode ser despachado agora: nao ha equipe adequada disponivel.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #72 (urgencia 1) aguardando equipe de Linha viva.
+Chamado #22 (urgencia 3) aguardando equipe de Rede.
+Nenhum chamado pode ser despachado agora: nao ha equipe adequada disponivel.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Equipe 01 | Rede | Em atendimento | chamado #12 (UC 100001337, Falta de energia)
+Equipe 02 | Rede | Em atendimento | chamado #14 (UC 100001788, Falta de energia)
+Equipe 03 | Linha viva | Em atendimento | chamado #68 (UC 100000364, Fio caido)
+Equipe 04 | Rede | Em atendimento | chamado #15 (UC 100000943, Transformador com defeito)
+Equipe 05 | Rede | Em atendimento | chamado #17 (UC 100000573, Poste danificado)
+Equipe 06 | Linha viva | Em atendimento | chamado #41 (UC 100000649, Fio caido)
+Equipe 07 | Rede | Em atendimento | chamado #18 (UC 100000667, Falta de energia)
+Equipe 08 | Rede | Em atendimento | chamado #19 (UC 100001378, Falta de energia)
+Equipe 09 | Linha viva | Em atendimento | chamado #57 (UC 100001177, Fio caido)
+Equipe 10 | Rede | Em atendimento | chamado #20 (UC 100001641, Falta de energia)
+Total: 10 equipe(s) em atendimento.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Linha viva (0 disponivel(is)):
+  (nenhuma)
+Rede (0 disponivel(is)):
+  (nenhuma)
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #12 concluido. Equipe 01 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #14 concluido. Equipe 02 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #68 concluido. Equipe 03 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #15 concluido. Equipe 04 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #17 concluido. Equipe 05 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #41 concluido. Equipe 06 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #18 concluido. Equipe 07 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #19 concluido. Equipe 08 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #57 concluido. Equipe 09 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Nome da equipe: Chamado #20 concluido. Equipe 10 disponivel novamente.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #72 (UC 100000631, Fio caido) despachado para a Equipe 03.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Chamado #80 (UC 100001038, Fio caido) despachado para a Equipe 06.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: Equipe 03 | Linha viva | Em atendimento | chamado #72 (UC 100000631, Fio caido)
+Equipe 06 | Linha viva | Em atendimento | chamado #80 (UC 100001038, Fio caido)
+Total: 2 equipe(s) em atendimento.
+
+===== FASE DE ATENDIMENTO =====
+1 - Cadastrar equipe
+2 - Listar equipes
+3 - Consultar equipe pelo nome
+4 - Listar equipes disponiveis
+5 - Listar equipes em atendimento
+6 - Despachar proximo chamado
+7 - Encerrar atendimento
+8 - Consultar equipe que atende uma instalacao
+9 - Carregar equipes de arquivo
+0 - Voltar
+Opcao: 
+===== CENTRAL DE DESPACHO - REDE ELETRICA =====
+Chamados na central: 89 | Instalacoes sem energia: 91
+1 - Instalacoes
+2 - Fase de abertura (atendente)
+3 - Fase de atendimento (coordenador)
+4 - Historico
+0 - Sair
+Opcao: 
+===== INSTALACOES =====
+1 - Cadastrar instalacao
+2 - Atualizar instalacao
+3 - Remover instalacao
+4 - Consultar instalacao pela UC
+5 - Listar instalacoes sem energia
+6 - Contar instalacoes sem energia
+7 - Listar instalacoes por tipo
+8 - Carregar instalacoes de arquivo
+0 - Voltar
+Opcao: UC 100000005 | Loja Barbosa | Comercial | Sem energia
+UC 100000014 | Otavio Vieira | Residencial | Sem energia
+UC 100000028 | Frigorifico Pereira | Industrial | Sem energia
+UC 100000047 | Eduarda Barbosa | Residencial | Sem energia
+UC 100000051 | Eduarda Oliveira | Residencial | Sem energia
+UC 100000103 | Fabrica de Moveis Lima | Industrial | Sem energia
+UC 100000119 | Otavio Rocha | Residencial | Sem energia
+UC 100000130 | Ana Martins | Residencial | Sem energia
+UC 100000168 | Joao Costa | Residencial | Sem energia
+UC 100000218 | Tiago Almeida | Residencial | Sem energia
+UC 100000252 | Joao Lima | Residencial | Sem energia
+UC 100000285 | Vanessa Schmidt | Residencial | Sem energia
+UC 100000317 | Diego Ribeiro | Residencial | Sem energia
+UC 100000359 | Gabriela Teixeira | Residencial | Sem energia
+UC 100000371 | Henrique Rocha | Residencial | Sem energia
+UC 100000404 | Frigorifico Vieira | Industrial | Sem energia
+UC 100000418 | William Pereira | Residencial | Sem energia
+UC 100000427 | Gabriela Silva | Residencial | Sem energia
+UC 100000464 | Felipe Barbosa | Residencial | Sem energia
+UC 100000519 | Loja Schmidt | Comercial | Sem energia
+UC 100000541 | Eduarda Silva | Residencial | Sem energia
+UC 100000583 | Gabriela Costa | Residencial | Sem energia
+UC 100000608 | William Moreira | Residencial | Sem energia
+UC 100000611 | Carla Pereira | Residencial | Sem energia
+UC 100000621 | Sabrina Pereira | Residencial | Sem energia
+UC 100000631 | Isadora Pereira | Residencial | Sem energia
+UC 100000670 | Farmacia Rodrigues | Comercial | Sem energia
+UC 100000683 | Felipe Schmidt | Residencial | Sem energia
+UC 100000695 | Tiago Schmidt | Residencial | Sem energia
+UC 100000703 | Rafael Rodrigues | Residencial | Sem energia
+UC 100000738 | Mercado Pereira | Comercial | Sem energia
+UC 100000742 | Carla Rocha | Residencial | Sem energia
+UC 100000755 | Vanessa Ribeiro | Residencial | Sem energia
+UC 100000774 | Joao Moreira | Residencial | Sem energia
+UC 100000795 | Isadora Schmidt | Residencial | Sem energia
+UC 100000808 | Joao Machado | Residencial | Sem energia
+UC 100000821 | Ana Pereira | Residencial | Sem energia
+UC 100000838 | Joao Pereira | Residencial | Sem energia
+UC 100000851 | Rafael Oliveira | Residencial | Sem energia
+UC 100000869 | William Ribeiro | Residencial | Sem energia
+UC 100000892 | Larissa Moreira | Residencial | Sem energia
+UC 100000919 | Felipe Pereira | Residencial | Sem energia
+UC 100000959 | Henrique Rocha | Residencial | Sem energia
+UC 100000979 | Sabrina Almeida | Residencial | Sem energia
+UC 100000994 | Diego Lima | Residencial | Sem energia
+UC 100001000 | Eduarda Oliveira | Residencial | Sem energia
+UC 100001013 | Vanessa Vieira | Residencial | Sem energia
+UC 100001038 | Larissa Nunes | Residencial | Sem energia
+UC 100001047 | Sabrina Lima | Residencial | Sem energia
+UC 100001121 | Metalurgica Carvalho | Industrial | Sem energia
+UC 100001151 | Isadora Almeida | Residencial | Sem energia
+UC 100001203 | Marcos Rocha | Residencial | Sem energia
+UC 100001212 | Otavio Lima | Residencial | Sem energia
+UC 100001238 | Fabrica de Moveis Souza | Industrial | Sem energia
+UC 100001266 | Carla Oliveira | Residencial | Sem energia
+UC 100001272 | Sabrina Carvalho | Residencial | Sem energia
+UC 100001297 | Joao Carvalho | Residencial | Sem energia
+UC 100001312 | Rafael Lima | Residencial | Sem energia
+UC 100001328 | William Teixeira | Residencial | Sem energia
+UC 100001345 | William Nunes | Residencial | Sem energia
+UC 100001389 | Natalia Carvalho | Residencial | Sem energia
+UC 100001393 | Marcos Schmidt | Residencial | Sem energia
+UC 100001425 | Gabriela Souza | Residencial | Sem energia
+UC 100001447 | Felipe Fagundes | Residencial | Sem energia
+UC 100001474 | Tiago Lima | Residencial | Sem energia
+UC 100001489 | Diego Carvalho | Residencial | Sem energia
+UC 100001497 | Eduarda Rodrigues | Residencial | Sem energia
+UC 100001516 | Fabrica de Moveis Ribeiro | Industrial | Sem energia
+UC 100001543 | Henrique Souza | Residencial | Sem energia
+UC 100001558 | Joao Teixeira | Residencial | Sem energia
+UC 100001575 | Vanessa Fagundes | Residencial | Sem energia
+UC 100001589 | Gabriela Barbosa | Residencial | Sem energia
+UC 100001602 | Eduarda Carvalho | Residencial | Sem energia
+UC 100001611 | Eduarda Silva | Residencial | Sem energia
+UC 100001628 | Restaurante Pereira | Comercial | Sem energia
+UC 100001651 | Larissa Fagundes | Residencial | Sem energia
+UC 100001666 | Natalia Pereira | Residencial | Sem energia
+UC 100001700 | William Martins | Residencial | Sem energia
+UC 100001714 | Ana Barbosa | Residencial | Sem energia
+UC 100001732 | Henrique Souza | Residencial | Sem energia
+UC 100001764 | Marcos Oliveira | Residencial | Sem energia
+UC 100001776 | Joao Pereira | Residencial | Sem energia
+UC 100001793 | Gabriela Costa | Residencial | Sem energia
+UC 100001809 | Mercado Martins | Comercial | Sem energia
+UC 100001829 | Vanessa Pereira | Residencial | Sem energia
+UC 100001839 | Felipe Silva | Residencial | Sem energia
+UC 100001860 | Natalia Vieira | Residencial | Sem energia
+UC 100001901 | Eduarda Pereira | Residencial | Sem energia
+UC 100001912 | Larissa Schmidt | Residencial | Sem energia
+UC 100001983 | Felipe Fagundes | Residencial | Sem energia
+UC 100001995 | Frigorifico Lima | Industrial | Sem energia
+Total: 91 instalacao(oes) sem energia.
+
+===== INSTALACOES =====
+1 - Cadastrar instalacao
+2 - Atualizar instalacao
+3 - Remover instalacao
+4 - Consultar instalacao pela UC
+5 - Listar instalacoes sem energia
+6 - Contar instalacoes sem energia
+7 - Listar instalacoes por tipo
+8 - Carregar instalacoes de arquivo
+0 - Voltar
+Opcao: 91 instalacao(oes) sem energia de 100000 cadastradas.
+
+===== INSTALACOES =====
+1 - Cadastrar instalacao
+2 - Atualizar instalacao
+3 - Remover instalacao
+4 - Consultar instalacao pela UC
+5 - Listar instalacoes sem energia
+6 - Contar instalacoes sem energia
+7 - Listar instalacoes por tipo
+8 - Carregar instalacoes de arquivo
+0 - Voltar
+Opcao: 
+===== CENTRAL DE DESPACHO - REDE ELETRICA =====
+Chamados na central: 89 | Instalacoes sem energia: 91
+1 - Instalacoes
+2 - Fase de abertura (atendente)
+3 - Fase de atendimento (coordenador)
+4 - Historico
+0 - Sair
+Opcao: 
+===== HISTORICO =====
+1 - Navegar pelo historico
+2 - Chamados atendidos por uma equipe
+3 - Chamados de uma instalacao
+4 - Chamados cancelados
+5 - Chamados por tipo
+0 - Voltar
+Opcao: 
+--- Historico: pagina 1 de 9 ---
+#117 | UC 100000763 | Falta de energia | urgencia 3 | equipe: - | Cancelado
+#44 | UC 100001194 | Falta de energia | urgencia 3 | equipe: - | Cancelado
+#32 | UC 100000275 | Falta de energia | urgencia 3 | equipe: - | Cancelado
+#69 | UC 100000565 | Falta de energia | urgencia 2 | equipe: - | Cancelado
+#16 | UC 100001432 | Poste danificado | urgencia 3 | equipe: - | Cancelado
+[p] proxima  [a] anterior  [s] sair: 
+--- Historico: pagina 2 de 9 ---
+#83 | UC 100001874 | Fio caido | urgencia 1 | equipe: - | Cancelado
+#90 | UC 100001929 | Poste danificado | urgencia 3 | equipe: - | Cancelado
+#81 | UC 100000810 | Falta de energia | urgencia 2 | equipe: - | Cancelado
+#4 | UC 100000033 | Transformador com defeito | urgencia 3 | equipe: - | Cancelado
+#70 | UC 100000480 | Poste danificado | urgencia 3 | equipe: - | Cancelado
+[p] proxima  [a] anterior  [s] sair: 
+--- Historico: pagina 3 de 9 ---
+#131 | UC 100001723 | Falta de energia | urgencia 3 | equipe: - | Cancelado
+#74 | UC 100000652 | Falta de energia | urgencia 3 | equipe: - | Cancelado
+#7 | UC 100000089 | Falta de energia | urgencia 2 | equipe: Equipe 01 | Concluido
+#116 | UC 100000886 | Falta de energia | urgencia 2 | equipe: Equipe 02 | Concluido
+#11 | UC 100000268 | Fio caido | urgencia 1 | equipe: Equipe 03 | Concluido
+[p] proxima  [a] anterior  [s] sair: 
+--- Historico: pagina 2 de 9 ---
+#83 | UC 100001874 | Fio caido | urgencia 1 | equipe: - | Cancelado
+#90 | UC 100001929 | Poste danificado | urgencia 3 | equipe: - | Cancelado
+#81 | UC 100000810 | Falta de energia | urgencia 2 | equipe: - | Cancelado
+#4 | UC 100000033 | Transformador com defeito | urgencia 3 | equipe: - | Cancelado
+#70 | UC 100000480 | Poste danificado | urgencia 3 | equipe: - | Cancelado
+[p] proxima  [a] anterior  [s] sair: 
+--- Historico: pagina 3 de 9 ---
+#131 | UC 100001723 | Falta de energia | urgencia 3 | equipe: - | Cancelado
+#74 | UC 100000652 | Falta de energia | urgencia 3 | equipe: - | Cancelado
+#7 | UC 100000089 | Falta de energia | urgencia 2 | equipe: Equipe 01 | Concluido
+#116 | UC 100000886 | Falta de energia | urgencia 2 | equipe: Equipe 02 | Concluido
+#11 | UC 100000268 | Fio caido | urgencia 1 | equipe: Equipe 03 | Concluido
+[p] proxima  [a] anterior  [s] sair: 
+--- Historico: pagina 4 de 9 ---
+#122 | UC 100001892 | Falta de energia | urgencia 2 | equipe: Equipe 04 | Concluido
+#99 | UC 100001844 | Falta de energia | urgencia 2 | equipe: Equipe 05 | Concluido
+#13 | UC 100001531 | Fio caido | urgencia 1 | equipe: Equipe 06 | Concluido
+#25 | UC 100000345 | Transformador com defeito | urgencia 2 | equipe: Equipe 07 | Concluido
+#58 | UC 100001633 | Falta de energia | urgencia 2 | equipe: Equipe 08 | Concluido
+[p] proxima  [a] anterior  [s] sair: 
+--- Historico: pagina 5 de 9 ---
+#10 | UC 100000446 | Fio caido | urgencia 1 | equipe: Equipe 09 | Concluido
+#118 | UC 100000243 | Falta de energia | urgencia 2 | equipe: Equipe 10 | Concluido
+#1 | UC 100000339 | Falta de energia | urgencia 3 | equipe: Equipe 01 | Concluido
+#2 | UC 100001414 | Falta de energia | urgencia 3 | equipe: Equipe 02 | Concluido
+#24 | UC 100000932 | Fio caido | urgencia 1 | equipe: Equipe 03 | Concluido
+[p] proxima  [a] anterior  [s] sair: 
+===== HISTORICO =====
+1 - Navegar pelo historico
+2 - Chamados atendidos por uma equipe
+3 - Chamados de uma instalacao
+4 - Chamados cancelados
+5 - Chamados por tipo
+0 - Voltar
+Opcao: #117 | UC 100000763 | Falta de energia | urgencia 3 | equipe: - | Cancelado
+#44 | UC 100001194 | Falta de energia | urgencia 3 | equipe: - | Cancelado
+#32 | UC 100000275 | Falta de energia | urgencia 3 | equipe: - | Cancelado
+#69 | UC 100000565 | Falta de energia | urgencia 2 | equipe: - | Cancelado
+#16 | UC 100001432 | Poste danificado | urgencia 3 | equipe: - | Cancelado
+#83 | UC 100001874 | Fio caido | urgencia 1 | equipe: - | Cancelado
+#90 | UC 100001929 | Poste danificado | urgencia 3 | equipe: - | Cancelado
+#81 | UC 100000810 | Falta de energia | urgencia 2 | equipe: - | Cancelado
+#4 | UC 100000033 | Transformador com defeito | urgencia 3 | equipe: - | Cancelado
+#70 | UC 100000480 | Poste danificado | urgencia 3 | equipe: - | Cancelado
+#131 | UC 100001723 | Falta de energia | urgencia 3 | equipe: - | Cancelado
+#74 | UC 100000652 | Falta de energia | urgencia 3 | equipe: - | Cancelado
+Total: 12 chamado(s) cancelado(s).
+
+===== HISTORICO =====
+1 - Navegar pelo historico
+2 - Chamados atendidos por uma equipe
+3 - Chamados de uma instalacao
+4 - Chamados cancelados
+5 - Chamados por tipo
+0 - Voltar
+Opcao: Tipo (1-Fio caido 2-Poste danificado 3-Transformador com defeito 4-Falta de energia): #83 | UC 100001874 | Fio caido | urgencia 1 | equipe: - | Cancelado
+#11 | UC 100000268 | Fio caido | urgencia 1 | equipe: Equipe 03 | Concluido
+#13 | UC 100001531 | Fio caido | urgencia 1 | equipe: Equipe 06 | Concluido
+#10 | UC 100000446 | Fio caido | urgencia 1 | equipe: Equipe 09 | Concluido
+#24 | UC 100000932 | Fio caido | urgencia 1 | equipe: Equipe 03 | Concluido
+#48 | UC 100001148 | Fio caido | urgencia 1 | equipe: Equipe 06 | Concluido
+#62 | UC 100001951 | Fio caido | urgencia 1 | equipe: Equipe 09 | Concluido
+#68 | UC 100000364 | Fio caido | urgencia 1 | equipe: Equipe 03 | Concluido
+#41 | UC 100000649 | Fio caido | urgencia 1 | equipe: Equipe 06 | Concluido
+#57 | UC 100001177 | Fio caido | urgencia 1 | equipe: Equipe 09 | Concluido
+Total: 10 chamado(s) do tipo Fio caido.
+
+===== HISTORICO =====
+1 - Navegar pelo historico
+2 - Chamados atendidos por uma equipe
+3 - Chamados de uma instalacao
+4 - Chamados cancelados
+5 - Chamados por tipo
+0 - Voltar
+Opcao: Nome da equipe: #7 | UC 100000089 | Falta de energia | urgencia 2 | equipe: Equipe 01 | Concluido
+#1 | UC 100000339 | Falta de energia | urgencia 3 | equipe: Equipe 01 | Concluido
+#12 | UC 100001337 | Falta de energia | urgencia 3 | equipe: Equipe 01 | Concluido
+Total: 3 chamado(s) atendido(s) por Equipe 01.
+
+===== HISTORICO =====
+1 - Navegar pelo historico
+2 - Chamados atendidos por uma equipe
+3 - Chamados de uma instalacao
+4 - Chamados cancelados
+5 - Chamados por tipo
+0 - Voltar
+Opcao: 
+===== CENTRAL DE DESPACHO - REDE ELETRICA =====
+Chamados na central: 89 | Instalacoes sem energia: 91
+1 - Instalacoes
+2 - Fase de abertura (atendente)
+3 - Fase de atendimento (coordenador)
+4 - Historico
+0 - Sair
+Opcao: Sistema encerrado.
