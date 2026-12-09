@@ -5,7 +5,7 @@
 
 #define TAM_PAGINA 5
 
-typedef struct {
+typedef struct{
     Chamado *inicio;
     Chamado *fim;
     int quantidade;

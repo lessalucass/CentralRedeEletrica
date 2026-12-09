@@ -1,10 +1,10 @@
-Equipe 09;1
-Equipe 01;2
-Equipe 03;1
 Equipe 07;2
-Equipe 08;2
-Equipe 05;2
-Equipe 06;1
-Equipe 02;2
+Equipe 01;2
+Equipe 09;1
+Equipe 03;1
 Equipe 10;2
+Equipe 06;1
+Equipe 08;2
+Equipe 02;2
 Equipe 04;2
+Equipe 05;2
