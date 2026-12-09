@@ -7,7 +7,7 @@
 ## Integrantes:
 
 - Lucas Lessa Duarte - 24105031
-- [Nome e matrícula da dupla]
+- Nicolau Urach Freitas - 25101616
 
 Professor Orientador:
 
