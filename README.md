@@ -58,7 +58,7 @@ CentralRedeEletrica/
 
 ### `instalacao.c` / `.h` - Módulo 1: Registro de Instalações
 
-Gerencia o cadastro das instalações através de uma **árvore AVL**, organizada pelo número da UC, garantindo buscas, inserções e remoções em O(log n) no pior caso.
+Gerencia o cadastro das instalações através de uma **árvore AVL**, organizada pelo número da UC, garantindo buscas, inserções e remoções.
 
 - `inserir_instalacao()` - realiza a inserção de uma instalação;
 - `buscar_instalacao()` - busca uma instalação através da UC;
